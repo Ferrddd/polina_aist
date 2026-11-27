@@ -1,0 +1,932 @@
+{
+  "preprocessing_comparison": {
+    "autonomous_poly": {
+      "avg_fit_seconds": 1221.8557434036,
+      "min_wape_T": 0.6178093978754696,
+      "min_instability_T": 0.1438723993073019,
+      "min_wape_h": 0.5463051747441582,
+      "min_instability_h": 0.05954885023478116
+    },
+    "autonomous_fd": {
+      "avg_fit_seconds": 1286.5649459582,
+      "min_wape_T": 0.7547620371491567,
+      "min_instability_T": 0.16400848458671433,
+      "min_wape_h": 0.771398067748337,
+      "min_instability_h": 0.07692101300331852
+    }
+  },
+  "signal_check": {
+    "poly": {
+      "boundary_width": 54,
+      "inner_len": 432,
+      "jin_linear": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} = dT/dx0{power: 1.0}",
+          "r2": 0.5309051012976966,
+          "intercept": -0.11014709341133211,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.2389129588637273,
+              "r2_loss_if_dropped": 0.5309030444750462
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.23607291482781645,
+              "r2_loss_if_dropped": 0.008389266606679269
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.45335573976411203,
+          "intercept": 0.14569454644088345,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -2.873403824343809,
+              "r2_loss_if_dropped": 0.4533048139449861
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.2146470467789196,
+              "r2_loss_if_dropped": 0.005812310255783215
+            }
+          ]
+        }
+      },
+      "jin_cubic": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + -0.1 * T{power: 3.0} = dT/dx0{power: 1.0}",
+          "r2": 0.5327733492348453,
+          "intercept": -0.12082395490736822,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.2433776931072908,
+              "r2_loss_if_dropped": 0.5327702127524389
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.3772733152753447,
+              "r2_loss_if_dropped": 0.00822040733919549
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": 0.059216092842414136,
+              "r2_loss_if_dropped": 0.0018682479371486815
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.45335573976411203,
+          "intercept": 0.14569454644088345,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -2.873403824343809,
+              "r2_loss_if_dropped": 0.4533048139449861
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.2146470467789196,
+              "r2_loss_if_dropped": 0.005812310255783215
+            }
+          ]
+        }
+      },
+      "jin_quadratic_cubic": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + 0.1 * T{power: 2.0} + -0.1 * T{power: 3.0} = dT/dx0{power: 1.0}",
+          "r2": 0.5417702537992513,
+          "intercept": -0.2741881245537504,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.2673111440219003,
+              "r2_loss_if_dropped": 0.5415949246437749
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.26516384278511107,
+              "r2_loss_if_dropped": 0.0037576138672359427
+            },
+            {
+              "term": "T{'power': 2.0}",
+              "true": 0.1,
+              "fitted": 0.23538837301420826,
+              "r2_loss_if_dropped": 0.008996904564405939
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": -0.024832247869531476,
+              "r2_loss_if_dropped": 0.0002316378081956838
+            }
+          ]
+        }
+      },
+      "epde_modal_explicit": {
+        "dT": {
+          "equation": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
+          "r2": 0.5225158346910174,
+          "intercept": -0.1193844694900871,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.086552775561304,
+              "fitted": 1.2196399868699868,
+              "r2_loss_if_dropped": 0.5225158346910174
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.4475434295083288,
+          "intercept": 0.16686876210336377,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -2.8238265363699275,
+              "fitted": -2.833138667180423,
+              "r2_loss_if_dropped": 0.4475434295083288
+            }
+          ]
+        }
+      },
+      "jin_seasonal": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + -0.1 * T{power: 3.0} + 0.1 * sin{power: 1.0, freq: 6.283, dim: 0.0} + 0.1 * cos{power: 1.0, freq: 6.283, dim: 0.0} = dT/dx0{power: 1.0}",
+          "r2": 0.535017594123346,
+          "intercept": -0.12209591731792804,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.2441890882255708,
+              "r2_loss_if_dropped": 0.5333907082175728
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.39396953556998127,
+              "r2_loss_if_dropped": 0.008854029280083164
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": 0.06614466624460158,
+              "r2_loss_if_dropped": 0.002290258730028305
+            },
+            {
+              "term": "sin{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": 0.14400688006678236,
+              "r2_loss_if_dropped": 0.002189661198583326
+            },
+            {
+              "term": "cos{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": -0.024004590890785694,
+              "r2_loss_if_dropped": 6.077915596136574e-05
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} + 0.1 * sin{power: 1.0, freq: 6.283, dim: 0.0} + 0.1 * cos{power: 1.0, freq: 6.283, dim: 0.0} = dh/dx0{power: 1.0}",
+          "r2": 0.45512065682914526,
+          "intercept": 0.1458548791568945,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -2.875468335497183,
+              "r2_loss_if_dropped": 0.45384482051498
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.21407652526967214,
+              "r2_loss_if_dropped": 0.005780659705533875
+            },
+            {
+              "term": "sin{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": 0.13271770874443356,
+              "r2_loss_if_dropped": 0.000684128591416977
+            },
+            {
+              "term": "cos{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": -0.16683227050420493,
+              "r2_loss_if_dropped": 0.0010806385687031073
+            }
+          ]
+        }
+      }
+    },
+    "fd": {
+      "boundary_width": 54,
+      "inner_len": 432,
+      "jin_linear": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} = dT/dx0{power: 1.0}",
+          "r2": 0.3442249512803436,
+          "intercept": -0.11432643545270776,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.3394945979566966,
+              "r2_loss_if_dropped": 0.34421588695933036
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.2616121227481158,
+              "r2_loss_if_dropped": 0.005714296280967535
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.29111211116451075,
+          "intercept": 0.16175527088486236,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -3.1191141833276643,
+              "r2_loss_if_dropped": 0.29107421110659204
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.2313446802745176,
+              "r2_loss_if_dropped": 0.003679274325387949
+            }
+          ]
+        }
+      },
+      "jin_cubic": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + -0.1 * T{power: 3.0} = dT/dx0{power: 1.0}",
+          "r2": 0.34537648268800747,
+          "intercept": -0.1255817223697265,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.3442012118748605,
+              "r2_loss_if_dropped": 0.3453645129867562
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.4104621401830065,
+              "r2_loss_if_dropped": 0.0053968795496589506
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": 0.062424160442058674,
+              "r2_loss_if_dropped": 0.001151531407663886
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.29111211116451075,
+          "intercept": 0.16175527088486236,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -3.1191141833276643,
+              "r2_loss_if_dropped": 0.29107421110659204
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.2313446802745176,
+              "r2_loss_if_dropped": 0.003679274325387949
+            }
+          ]
+        }
+      },
+      "jin_quadratic_cubic": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + 0.1 * T{power: 2.0} + -0.1 * T{power: 3.0} = dT/dx0{power: 1.0}",
+          "r2": 0.35162995356503246,
+          "intercept": -0.2972658870836494,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.3709936141580703,
+              "r2_loss_if_dropped": 0.35155582273827124
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.2849607197053043,
+              "r2_loss_if_dropped": 0.002406960109595291
+            },
+            {
+              "term": "T{'power': 2.0}",
+              "true": 0.1,
+              "fitted": 0.26350650414300975,
+              "r2_loss_if_dropped": 0.006253470877024991
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": -0.031664108049811734,
+              "r2_loss_if_dropped": 0.00020889461695883238
+            }
+          ]
+        }
+      },
+      "epde_modal_explicit": {
+        "dT": {
+          "equation": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
+          "r2": 0.33851065499937605,
+          "intercept": -0.12456314374407775,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.086552775561304,
+              "fitted": 1.3181366072756184,
+              "r2_loss_if_dropped": 0.33851065499937605
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
+          "r2": 0.2874328368391228,
+          "intercept": 0.1845766524319635,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -2.8238265363699275,
+              "fitted": -3.0757167546187523,
+              "r2_loss_if_dropped": 0.2874328368391228
+            }
+          ]
+        }
+      },
+      "jin_seasonal": {
+        "dT": {
+          "equation": "1.0 * h{power: 1.0} + -0.3 * T{power: 1.0} + -0.1 * T{power: 3.0} + 0.1 * sin{power: 1.0, freq: 6.283, dim: 0.0} + 0.1 * cos{power: 1.0, freq: 6.283, dim: 0.0} = dT/dx0{power: 1.0}",
+          "r2": 0.3470422493312687,
+          "intercept": -0.1271013812680225,
+          "terms": [
+            {
+              "term": "h{'power': 1.0}",
+              "true": 1.0,
+              "fitted": 1.345103709082894,
+              "r2_loss_if_dropped": 0.3457797559436462
+            },
+            {
+              "term": "T{'power': 1.0}",
+              "true": -0.3,
+              "fitted": -0.4307141335212157,
+              "r2_loss_if_dropped": 0.005869610355218935
+            },
+            {
+              "term": "T{'power': 3.0}",
+              "true": -0.1,
+              "fitted": 0.07077803902643948,
+              "r2_loss_if_dropped": 0.0014544784589367588
+            },
+            {
+              "term": "sin{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": 0.16475765157816705,
+              "r2_loss_if_dropped": 0.0015897066066357102
+            },
+            {
+              "term": "cos{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": -0.037493798482055,
+              "r2_loss_if_dropped": 8.224325349548423e-05
+            }
+          ]
+        },
+        "dh": {
+          "equation": "-3.0 * T{power: 1.0} + -0.2 * h{power: 1.0} + 0.1 * sin{power: 1.0, freq: 6.283, dim: 0.0} + 0.1 * cos{power: 1.0, freq: 6.283, dim: 0.0} = dh/dx0{power: 1.0}",
+          "r2": 0.29241739396107114,
+          "intercept": 0.1619427496107495,
+          "terms": [
+            {
+              "term": "T{'power': 1.0}",
+              "true": -3.0,
+              "fitted": -3.1215251210337467,
+              "r2_loss_if_dropped": 0.2914526811244119
+            },
+            {
+              "term": "h{'power': 1.0}",
+              "true": -0.2,
+              "fitted": 0.23067617595225048,
+              "r2_loss_if_dropped": 0.0036575391077345865
+            },
+            {
+              "term": "sin{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": 0.15410296731922307,
+              "r2_loss_if_dropped": 0.0005026274172317269
+            },
+            {
+              "term": "cos{'dim': 0.0, 'freq': 6.283, 'power': 1.0}",
+              "true": 0.1,
+              "fitted": -0.19476115413696168,
+              "r2_loss_if_dropped": 0.000802544649532333
+            }
+          ]
+        }
+      }
+    }
+  },
+  "holdout_validation": {
+    "train_frac": 0.7,
+    "split": 378,
+    "train_samples": 378,
+    "test_samples": 162,
+    "train_period_yr": [
+      0.0,
+      31.416666666666515
+    ],
+    "test_period_yr": [
+      31.5,
+      44.916666666666515
+    ],
+    "segmented_diff": true,
+    "preprocessor": "poly (Chebyshev window=11, poly_order=3, independent per segment)",
+    "boundary_width": 16,
+    "test_interior_samples": 130,
+    "selected_epde_system": [
+      "/ 1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -2.9268338222977683 * T{power: 1.0} + 0.29498691615295364 * dT/dx0{power: 1.0} * T{power: 2.0} = dh/dx0{power: 1.0}"
+    ],
+    "selection_meta": {
+      "equations": [
+        "/ 1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+        "\\ -2.9268338222977683 * T{power: 1.0} + 0.29498691615295364 * dT/dx0{power: 1.0} * T{power: 2.0} = dh/dx0{power: 1.0}"
+      ],
+      "objectives": [
+        0.7566963125394309,
+        0.7136130118238568,
+        0.17133525376725878,
+        0.4927707773420049
+      ],
+      "seed": 42,
+      "source": "pareto0_system"
+    },
+    "test_derivative": {
+      "epde_discovered": {
+        "dT": {
+          "r2": 0.5197786365247767,
+          "wape": 0.7288887650416788,
+          "rmse": 1.4524782232068325
+        },
+        "dh": {
+          "r2": 0.4997527181958765,
+          "wape": 0.7173048043590282,
+          "rmse": 2.18853899817205
+        }
+      },
+      "jin_train_calibrated": {
+        "equations": [
+          "1.0413422615154213 * h{power: 1.0} + -0.38201912210671607 * T{power: 1.0} + 0.04790136584986457 = dT/dx0{power: 1.0}",
+          "-3.1318081125275437 * T{power: 1.0} + 0.3480164677408194 * h{power: 1.0} + 0.0989088546477436 = dh/dx0{power: 1.0}"
+        ],
+        "dT": {
+          "r2": 0.4687719124683438,
+          "wape": 0.7681847488700481,
+          "rmse": 1.527669493750892
+        },
+        "dh": {
+          "r2": 0.4271753793727324,
+          "wape": 0.7671552275681265,
+          "rmse": 2.34192379454542
+        }
+      },
+      "epde_min_wape_coupled": {
+        "equations": [
+          "/ 1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+          "\\ -2.9268338222977683 * T{power: 1.0} + 0.29498691615295364 * dT/dx0{power: 1.0} * T{power: 2.0} = dh/dx0{power: 1.0}"
+        ],
+        "meta": {
+          "equations": [
+            "/ 1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+            "\\ -2.9268338222977683 * T{power: 1.0} + 0.29498691615295364 * dT/dx0{power: 1.0} * T{power: 2.0} = dh/dx0{power: 1.0}"
+          ],
+          "objectives": [
+            0.7566963125394309,
+            0.7136130118238568,
+            0.17133525376725878,
+            0.4927707773420049
+          ],
+          "wape_sum": 1.4703093243632877,
+          "seed": 42,
+          "source": "pareto0_min_wape_system"
+        },
+        "dT": {
+          "r2": 0.5197786365247767,
+          "wape": 0.7288887650416788,
+          "rmse": 1.4524782232068325
+        },
+        "dh": {
+          "r2": 0.4997527181958765,
+          "wape": 0.7173048043590282,
+          "rmse": 2.18853899817205
+        }
+      },
+      "epde_linear_backbone": {
+        "equations": [
+          "1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+          "-2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+        ],
+        "meta": {
+          "equations": [
+            "1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+            "-2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+          ],
+          "objectives": [
+            0.7566963125394309,
+            0.768933229883897,
+            0.17133525376725878,
+            0.0942446493065064
+          ],
+          "seeds": [
+            100,
+            100
+          ],
+          "source": "pareto0_linear_backbone_pair"
+        },
+        "dT": {
+          "r2": 0.5197786365247767,
+          "wape": 0.7288887650416788,
+          "rmse": 1.4524782232068325
+        },
+        "dh": {
+          "r2": 0.45968471429275826,
+          "wape": 0.7362951454448667,
+          "rmse": 2.2744979414957167
+        }
+      }
+    },
+    "causal_trajectory": {
+      "epde_12m": {
+        "success": false
+      },
+      "epde_24m": {
+        "success": false
+      },
+      "epde_full_tail": {
+        "success": false
+      },
+      "jin_24m": {
+        "success": true,
+        "n_steps": 25,
+        "span_years": 2.0,
+        "T": {
+          "r2": -1.8979164355116325,
+          "rmse": 0.5995284574808596,
+          "mae": 0.5321851937333624,
+          "corr": -0.7042760812171148
+        },
+        "h": {
+          "r2": -7.530854092076089,
+          "rmse": 1.5083915686072427,
+          "mae": 1.2892917159148596,
+          "corr": -0.7639215627946987
+        }
+      },
+      "jin_full_tail": {
+        "success": true,
+        "n_steps": 130,
+        "span_years": 10.75,
+        "T": {
+          "r2": -0.13721176062056273,
+          "rmse": 0.8806477132227231,
+          "mae": 0.7048121335164503,
+          "corr": -0.03401283030577641
+        },
+        "h": {
+          "r2": -0.4246618123293797,
+          "rmse": 1.3926170595108642,
+          "mae": 1.137437981616021,
+          "corr": -0.10371020730579826
+        }
+      },
+      "epde_min_wape_12m": {
+        "success": false
+      },
+      "epde_min_wape_24m": {
+        "success": false
+      },
+      "epde_min_wape_full_tail": {
+        "success": false
+      },
+      "epde_linear_12m": {
+        "success": true,
+        "n_steps": 13,
+        "span_years": 1.0,
+        "T": {
+          "r2": -7.105605166420419,
+          "rmse": 0.6359906339346543,
+          "mae": 0.580817360591703,
+          "corr": -0.4376099856259033
+        },
+        "h": {
+          "r2": -6.4114599471557,
+          "rmse": 1.0337855870585935,
+          "mae": 0.8009310848203964,
+          "corr": -0.8835388843249564
+        }
+      },
+      "epde_linear_24m": {
+        "success": true,
+        "n_steps": 25,
+        "span_years": 2.0,
+        "T": {
+          "r2": -2.1756989943262575,
+          "rmse": 0.627605208442596,
+          "mae": 0.5594733827599033,
+          "corr": -0.721641391066318
+        },
+        "h": {
+          "r2": -7.889953121344464,
+          "rmse": 1.5398115559340881,
+          "mae": 1.3241194613070988,
+          "corr": -0.7428396364347696
+        }
+      },
+      "epde_linear_full_tail": {
+        "success": true,
+        "n_steps": 130,
+        "span_years": 10.75,
+        "T": {
+          "r2": -0.29777160049965645,
+          "rmse": 0.940763964458104,
+          "mae": 0.7470509942878891,
+          "corr": -0.15315286724276947
+        },
+        "h": {
+          "r2": -0.50726243242741,
+          "rmse": 1.432419605927785,
+          "mae": 1.177806703388023,
+          "corr": -0.1254782949074331
+        }
+      }
+    }
+  },
+  "holdout_validation_seasonal": {
+    "train_frac": 0.7,
+    "split": 378,
+    "train_samples": 378,
+    "test_samples": 162,
+    "train_period_yr": [
+      0.0,
+      31.416666666666515
+    ],
+    "test_period_yr": [
+      31.5,
+      44.916666666666515
+    ],
+    "segmented_diff": true,
+    "preprocessor": "poly (Chebyshev window=11, poly_order=3, independent per segment)",
+    "boundary_width": 16,
+    "test_interior_samples": 130,
+    "selected_epde_system": [
+      "/ 0.9893345462701548 * h{power: 1.0} + -0.8830552258601017 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    "selection_meta": {
+      "equations": [
+        "/ 0.9893345462701548 * h{power: 1.0} + -0.8830552258601017 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
+        "\\ -2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+      ],
+      "objectives": [
+        0.7096368800259671,
+        0.768933229883897,
+        0.30080343416042415,
+        0.0942446493065064
+      ],
+      "seed": 100,
+      "source": "pareto0_system"
+    },
+    "test_derivative": {
+      "epde_discovered": {
+        "dT": {
+          "r2": 0.3321563404208815,
+          "wape": 0.8425536893355879,
+          "rmse": 1.7128774627175922
+        },
+        "dh": {
+          "r2": 0.45968471429275826,
+          "wape": 0.7362951454448667,
+          "rmse": 2.2744979414957167
+        }
+      },
+      "jin_train_calibrated": {
+        "equations": [
+          "1.0413422615154213 * h{power: 1.0} + -0.38201912210671607 * T{power: 1.0} + 0.04790136584986457 = dT/dx0{power: 1.0}",
+          "-3.1318081125275437 * T{power: 1.0} + 0.3480164677408194 * h{power: 1.0} + 0.0989088546477436 = dh/dx0{power: 1.0}"
+        ],
+        "dT": {
+          "r2": 0.4687719124683438,
+          "wape": 0.7681847488700481,
+          "rmse": 1.527669493750892
+        },
+        "dh": {
+          "r2": 0.4271753793727324,
+          "wape": 0.7671552275681265,
+          "rmse": 2.34192379454542
+        }
+      },
+      "epde_min_wape_coupled": {
+        "equations": [
+          "/ 1.0233074882293198 * h{power: 1.0} + 0.030826861777834027 * dh/dx0{power: 1.0} * h{power: 2.0} + 0.12381444126153204 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+          "\\ -2.0469653581667497 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} + -2.3418147131039166 * T{power: 1.0} = dh/dx0{power: 1.0}"
+        ],
+        "meta": {
+          "equations": [
+            "/ 1.0233074882293198 * h{power: 1.0} + 0.030826861777834027 * dh/dx0{power: 1.0} * h{power: 2.0} + 0.12381444126153204 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+            "\\ -2.0469653581667497 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} + -2.3418147131039166 * T{power: 1.0} = dh/dx0{power: 1.0}"
+          ],
+          "objectives": [
+            0.6995580983293143,
+            0.6912095925081672,
+            0.559737061882123,
+            0.4239584311407686
+          ],
+          "wape_sum": 1.3907676908374813,
+          "seed": 7,
+          "source": "pareto0_min_wape_system"
+        },
+        "dT": {
+          "r2": 0.458524288368219,
+          "wape": 0.7755909308285389,
+          "rmse": 1.5423338203722292
+        },
+        "dh": {
+          "r2": 0.03453447161890644,
+          "wape": 0.9700199748102221,
+          "rmse": 3.0403970824507347
+        }
+      },
+      "epde_linear_backbone": {
+        "equations": [
+          "1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+          "-2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+        ],
+        "meta": {
+          "equations": [
+            "1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+            "-2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+          ],
+          "objectives": [
+            0.7566963125394309,
+            0.768933229883897,
+            0.17133525376725878,
+            0.0942446493065064
+          ],
+          "seeds": [
+            100,
+            100
+          ],
+          "source": "pareto0_linear_backbone_pair"
+        },
+        "dT": {
+          "r2": 0.5197786365247767,
+          "wape": 0.7288887650416788,
+          "rmse": 1.4524782232068325
+        },
+        "dh": {
+          "r2": 0.45968471429275826,
+          "wape": 0.7362951454448667,
+          "rmse": 2.2744979414957167
+        }
+      }
+    },
+    "causal_trajectory": {
+      "epde_12m": {
+        "success": false
+      },
+      "epde_24m": {
+        "success": false
+      },
+      "epde_full_tail": {
+        "success": false
+      },
+      "jin_24m": {
+        "success": true,
+        "n_steps": 25,
+        "span_years": 2.0,
+        "T": {
+          "r2": -1.8979164355116325,
+          "rmse": 0.5995284574808596,
+          "mae": 0.5321851937333624,
+          "corr": -0.7042760812171148
+        },
+        "h": {
+          "r2": -7.530854092076089,
+          "rmse": 1.5083915686072427,
+          "mae": 1.2892917159148596,
+          "corr": -0.7639215627946987
+        }
+      },
+      "jin_full_tail": {
+        "success": true,
+        "n_steps": 130,
+        "span_years": 10.75,
+        "T": {
+          "r2": -0.13721176062056273,
+          "rmse": 0.8806477132227231,
+          "mae": 0.7048121335164503,
+          "corr": -0.03401283030577641
+        },
+        "h": {
+          "r2": -0.4246618123293797,
+          "rmse": 1.3926170595108642,
+          "mae": 1.137437981616021,
+          "corr": -0.10371020730579826
+        }
+      },
+      "epde_min_wape_12m": {
+        "success": false
+      },
+      "epde_min_wape_24m": {
+        "success": false
+      },
+      "epde_min_wape_full_tail": {
+        "success": false
+      },
+      "epde_linear_12m": {
+        "success": true,
+        "n_steps": 13,
+        "span_years": 1.0,
+        "T": {
+          "r2": -7.105605166420419,
+          "rmse": 0.6359906339346543,
+          "mae": 0.580817360591703,
+          "corr": -0.4376099856259033
+        },
+        "h": {
+          "r2": -6.4114599471557,
+          "rmse": 1.0337855870585935,
+          "mae": 0.8009310848203964,
+          "corr": -0.8835388843249564
+        }
+      },
+      "epde_linear_24m": {
+        "success": true,
+        "n_steps": 25,
+        "span_years": 2.0,
+        "T": {
+          "r2": -2.1756989943262575,
+          "rmse": 0.627605208442596,
+          "mae": 0.5594733827599033,
+          "corr": -0.721641391066318
+        },
+        "h": {
+          "r2": -7.889953121344464,
+          "rmse": 1.5398115559340881,
+          "mae": 1.3241194613070988,
+          "corr": -0.7428396364347696
+        }
+      },
+      "epde_linear_full_tail": {
+        "success": true,
+        "n_steps": 130,
+        "span_years": 10.75,
+        "T": {
+          "r2": -0.29777160049965645,
+          "rmse": 0.940763964458104,
+          "mae": 0.7470509942878891,
+          "corr": -0.15315286724276947
+        },
+        "h": {
+          "r2": -0.50726243242741,
+          "rmse": 1.432419605927785,
+          "mae": 1.177806703388023,
+          "corr": -0.1254782949074331
+        }
+      }
+    }
+  }
+}

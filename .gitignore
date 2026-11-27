@@ -1,0 +1,28 @@
+# External EPDE repository and its virtual environment (~1.8 GB, cloned separately:
+# git clone -b domain_refactor https://github.com/ITMO-NSS-team/EPDE.git)
+EPDE/
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+
+# Local scratch/assignment notes, study guide PDF, duplicate archive, and obsolete experiment caches
+Задание.txt
+ПЛАН_И_РЕЙТИНГ_ДАТАСЕТОВ.md
+Чужие датасеты.txt
+metodichka_enso_epde.pdf
+solution_tz_baseline/
+solution_advanced/
+results/epde_runs/*savgol*
+results/epde_runs/*custom_nl*
+results/epde_runs/*order2*
