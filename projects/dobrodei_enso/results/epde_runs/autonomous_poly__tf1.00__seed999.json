@@ -1,0 +1,280 @@
+{
+  "status": "ok",
+  "pid": 626,
+  "variant": "autonomous_poly",
+  "seed": 999,
+  "train_frac": 1.0,
+  "n_samples": 540,
+  "inner_shape": [
+    528
+  ],
+  "boundary_width": [
+    6
+  ],
+  "fit_seconds": 1224.8197989989999,
+  "search_config": {
+    "domain": {
+      "boundary_width": "auto",
+      "time_axis": 0,
+      "evaluation_form": "strong"
+    },
+    "preprocessing": {
+      "default_preprocessor_type": "poly",
+      "preprocessor_kwargs": {
+        "polynomial_window": 11,
+        "poly_order": 3,
+        "mp_poolsize": 1
+      },
+      "max_deriv_order": [
+        1
+      ]
+    },
+    "search_space": {
+      "data_fun_pow": 3,
+      "deriv_fun_pow": 1,
+      "equation_terms_max_number": 6,
+      "equation_factors_max_number": {
+        "factors_num": [
+          1,
+          2
+        ],
+        "probas": [
+          0.65,
+          0.35
+        ]
+      },
+      "system_rps_mode": "repair"
+    },
+    "objectives": {},
+    "solver": {
+      "use_solver": false,
+      "device": "cpu"
+    },
+    "evolution": {
+      "population_size": 32,
+      "training_epochs": 12,
+      "early_stopping_patience": 6
+    },
+    "runtime": {
+      "memory_for_cache": 2,
+      "verbose_params": {
+        "show_iter_idx": false,
+        "candidate_objectives": false
+      }
+    }
+  },
+  "front": [
+    [
+      "/ 1.0865527755613036 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -2.823826536369927 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.03185011689211072 * dh/dx0{power: 1.0} * h{power: 2.0} + 1.0875517616880608 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -0.8811991708906854 * T{power: 3.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}"
+    ],
+    [
+      "/ 1.0884574748972227 * h{power: 1.0} + 0.02824930424535837 * dh/dx0{power: 1.0} * T{power: 2.0} = dT/dx0{power: 1.0}",
+      "\\ -2.823826536369928 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ -0.5227322606035127 * T{power: 3.0} * dT/dx0{power: 1.0} + 0.9064821961444496 * h{power: 1.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}",
+      "\\ -0.027990358654522225 * h{power: 3.0} + 0.5703277373357056 * dT/dx0{power: 1.0} + -2.7833977016895015 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.9064821961444497 * dh/dx0{power: 1.0} * h{power: 1.0} + -0.5227322606035126 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
+      "\\ -2.822828591817725 * T{power: 1.0} + 0.25383535226367254 * T{power: 2.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.9064821961444497 * h{power: 1.0} * dh/dx0{power: 1.0} + -0.5227322606035126 * T{power: 3.0} * dT/dx0{power: 1.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}",
+      "\\ -0.02516259276058 * T{power: 2.0} * h{power: 3.0} + -2.781426058694324 * T{power: 1.0} + 0.5511350959703631 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
+      "\\ -2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 1.2829842565754919 * h{power: 1.0} * T{power: 1.0} + 0.03582937253945001 * h{power: 3.0} = T{power: 1.0} * dT/dx0{power: 1.0}",
+      "\\ -2.8250184757375676 * T{power: 1.0} + 0.4935485146166626 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.17712691043826534 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -0.07634034805730959 * dT/dx0{power: 1.0} * dh/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}"
+    ],
+    [
+      "/ 0.5683855413881738 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ 0.25383535226367254 * T{power: 2.0} * dT/dx0{power: 1.0} + -2.822828591817725 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 1.1188634878503319 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
+      "\\ 0.49195037229332306 * dT/dx0{power: 1.0} + -0.8809826718932301 * T{power: 3.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.5683855413881737 * h{power: 1.0} * T{power: 2.0} = dT/dx0{power: 1.0}",
+      "\\ -0.5227322606035127 * T{power: 3.0} * dT/dx0{power: 1.0} + 0.9064821961444496 * dh/dx0{power: 1.0} * h{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}"
+    ]
+  ],
+  "objectives": [
+    [
+      0.7386430026221636,
+      0.7532564788190411,
+      0.1838402935687419,
+      0.05954885023478116
+    ],
+    [
+      0.705991360939411,
+      0.801621506848186,
+      0.5783223402642316,
+      0.2185824541773598
+    ],
+    [
+      0.6753155099565691,
+      0.5463051747441582,
+      0.4229925752410721,
+      0.4401576998436941
+    ],
+    [
+      0.7298913076562287,
+      0.7532564788190411,
+      0.6386301585949488,
+      0.05954885023478116
+    ],
+    [
+      0.6587922982766705,
+      0.6637272124294668,
+      0.5947339883791478,
+      1.036868081414832
+    ],
+    [
+      0.6587922982766704,
+      0.7112500005226364,
+      0.5947339883791476,
+      0.4590664184999406
+    ],
+    [
+      0.6587922982766704,
+      0.6627710670012333,
+      0.5947339883791476,
+      1.125241913189016
+    ],
+    [
+      0.9612363239874151,
+      0.7532564788190411,
+      0.1438723993073019,
+      0.05954885023478116
+    ],
+    [
+      0.6650090442000227,
+      0.6738440115012316,
+      2.019936343511578,
+      0.34351607282675245
+    ],
+    [
+      0.9489197855373954,
+      0.5463051747441582,
+      0.230254004751041,
+      0.4401576998436941
+    ],
+    [
+      0.8767420355873671,
+      0.7112500005226364,
+      0.33321119330700855,
+      0.45906641849994057
+    ],
+    [
+      0.9612363239874151,
+      0.7388017789792372,
+      0.1438723993073019,
+      0.4891556577754824
+    ],
+    [
+      0.876742035587367,
+      0.6587922982766705,
+      0.33321119330700855,
+      0.5947339883791478
+    ]
+  ],
+  "per_variable_fronts": {
+    "T": [
+      {
+        "text_form": "0.9064821961444497 * dh/dx0{power: 1.0} * h{power: 1.0} + -0.5227322606035126 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6587922982766704,
+        "instability": 0.5947339883791476,
+        "weights_final": [
+          0.9064821961444497,
+          -0.5227322606035126,
+          0.0
+        ]
+      },
+      {
+        "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6753155099565691,
+        "instability": 0.4229925752410721,
+        "weights_final": [
+          0.17664902044231318,
+          1.0860168634991185,
+          0.0
+        ]
+      },
+      {
+        "text_form": "1.0865527755613036 * h{power: 1.0} = dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.7386430026221636,
+        "instability": 0.1838402935687419,
+        "weights_final": [
+          1.0865527755613036,
+          0.0
+        ]
+      },
+      {
+        "text_form": "1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.9612363239874151,
+        "instability": 0.1438723993073019,
+        "weights_final": [
+          1.118863487850332,
+          0.0
+        ]
+      }
+    ],
+    "h": [
+      {
+        "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.5463051747441582,
+        "instability": 0.4401576998436941,
+        "weights_final": [
+          -0.07634034805730959,
+          -3.209575634786488,
+          0.0
+        ]
+      },
+      {
+        "text_form": "-2.8250184757375676 * T{power: 1.0} + 0.4935485146166626 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6738440115012316,
+        "instability": 0.34351607282675245,
+        "weights_final": [
+          -2.8250184757375676,
+          0.4935485146166626,
+          0.0
+        ]
+      },
+      {
+        "text_form": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.7532564788190411,
+        "instability": 0.05954885023478116,
+        "weights_final": [
+          -2.8238265363699275,
+          0.0
+        ]
+      }
+    ]
+  }
+}

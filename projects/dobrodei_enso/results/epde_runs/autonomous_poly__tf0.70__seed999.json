@@ -1,0 +1,315 @@
+{
+  "status": "ok",
+  "pid": 1184,
+  "variant": "autonomous_poly",
+  "seed": 999,
+  "train_frac": 0.7,
+  "n_samples": 378,
+  "inner_shape": [
+    366
+  ],
+  "boundary_width": [
+    6
+  ],
+  "fit_seconds": 758.3071940769996,
+  "search_config": {
+    "domain": {
+      "boundary_width": "auto",
+      "time_axis": 0,
+      "evaluation_form": "strong"
+    },
+    "preprocessing": {
+      "default_preprocessor_type": "poly",
+      "preprocessor_kwargs": {
+        "polynomial_window": 11,
+        "poly_order": 3,
+        "mp_poolsize": 1
+      },
+      "max_deriv_order": [
+        1
+      ]
+    },
+    "search_space": {
+      "data_fun_pow": 3,
+      "deriv_fun_pow": 1,
+      "equation_terms_max_number": 6,
+      "equation_factors_max_number": {
+        "factors_num": [
+          1,
+          2
+        ],
+        "probas": [
+          0.65,
+          0.35
+        ]
+      },
+      "system_rps_mode": "repair"
+    },
+    "objectives": {},
+    "solver": {
+      "use_solver": false,
+      "device": "cpu"
+    },
+    "evolution": {
+      "population_size": 32,
+      "training_epochs": 12,
+      "early_stopping_patience": 6
+    },
+    "runtime": {
+      "memory_for_cache": 2,
+      "verbose_params": {
+        "show_iter_idx": false,
+        "candidate_objectives": false
+      }
+    }
+  },
+  "front": [
+    [
+      "/ 1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -2.906065354566826 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.19331094664152876 * dh/dx0{power: 1.0} + 1.023396410053402 * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ 0.8279569355195853 * h{power: 1.0} * dh/dx0{power: 1.0} + -0.6582735615261771 * dT/dx0{power: 1.0} * T{power: 3.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ -0.658273561526177 * T{power: 3.0} * dT/dx0{power: 1.0} + 0.8279569355195852 * h{power: 1.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}",
+      "\\ -2.932597889957397 * T{power: 1.0} + 0.5770640694545963 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.19145109676130082 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ -0.5807965931127329 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * h{power: 1.0}"
+    ],
+    [
+      "/ -2.015287366368749 * T{power: 1.0} * dT/dx0{power: 1.0} + 0.8057042109446593 * dh/dx0{power: 1.0} * h{power: 1.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}",
+      "\\ -2.906065354566828 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.08873401058490622 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + 0.8972620437729146 * h{power: 2.0} = h{power: 1.0} * dT/dx0{power: 1.0}",
+      "\\ -3.847479848921891 * T{power: 3.0} + 0.5199715047562868 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * T{power: 2.0}"
+    ],
+    [
+      "/ -0.1507434331732027 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + 1.0440178140003518 * T{power: 3.0} * h{power: 1.0} = T{power: 3.0} * dT/dx0{power: 1.0}",
+      "\\ 0.5770640694545962 * dT/dx0{power: 1.0} + -2.9325978899573966 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 1.2402016102977078 * T{power: 3.0} * h{power: 1.0} + 0.043249610345998 * h{power: 3.0} = dT/dx0{power: 1.0} * T{power: 3.0}",
+      "\\ 0.29498691615295364 * T{power: 2.0} * dT/dx0{power: 1.0} + -2.926833822297768 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.5062632700816164 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0}",
+      "\\ 0.026336089077522013 * h{power: 3.0} + -2.976649099295381 * T{power: 1.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.23072467251572523 * dh/dx0{power: 1.0} + 1.2063783032497264 * h{power: 1.0} * T{power: 2.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
+      "\\ -0.3102226172314096 * h{power: 3.0} + -0.3783166634099585 * T{power: 1.0} * h{power: 3.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ -2.0152873663687503 * dT/dx0{power: 1.0} * T{power: 1.0} + 0.8057042109446588 * h{power: 1.0} * dh/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
+      "\\ 0.042789903755615845 * dT/dx0{power: 1.0} * h{power: 2.0} + -1.0636779172919226 * T{power: 3.0} = dh/dx0{power: 1.0}"
+    ],
+    [
+      "/ 0.06771901718752749 * dh/dx0{power: 1.0} * T{power: 2.0} + 0.02378378218179368 * h{power: 2.0} * dh/dx0{power: 1.0} + 1.2226304977417828 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
+      "\\ -0.05139709161055193 * h{power: 3.0} + 0.7161194000903353 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}"
+    ]
+  ],
+  "objectives": [
+    [
+      0.7566963125394309,
+      0.768933229883897,
+      0.17133525376725878,
+      0.0942446493065064
+    ],
+    [
+      0.6788995363005176,
+      0.6834869863233136,
+      0.3178652787087414,
+      0.30027244162039934
+    ],
+    [
+      0.6834869863233134,
+      0.6584995975598045,
+      0.30027244162039946,
+      0.238629834647908
+    ],
+    [
+      0.9437723302909375,
+      0.9054320429622994,
+      0.15719216680565892,
+      0.19904375815243736
+    ],
+    [
+      0.6946439477422455,
+      0.768933229883897,
+      0.2648422557479843,
+      0.0942446493065064
+    ],
+    [
+      0.62227791283086,
+      0.49846758367289423,
+      0.36414429951346905,
+      0.24328710540680448
+    ],
+    [
+      0.6417153818556782,
+      0.6584995975598045,
+      0.39467880911804143,
+      0.23862983464790802
+    ],
+    [
+      0.6041280140995255,
+      0.7136130118238568,
+      0.6136275638359047,
+      0.4927707773420049
+    ],
+    [
+      0.8948327022403352,
+      0.7639128490691064,
+      0.21675495732313554,
+      1.1118976653648784
+    ],
+    [
+      0.6893046243572974,
+      0.9380054962163077,
+      0.21048400479773963,
+      1.4171981097942672
+    ],
+    [
+      0.6946439477422455,
+      0.7616335067575166,
+      0.2648422557479843,
+      0.7076425518122619
+    ],
+    [
+      0.6006281376568167,
+      0.9397596099168526,
+      1.129020807904582,
+      0.6391416242341347
+    ]
+  ],
+  "per_variable_fronts": {
+    "T": [
+      {
+        "text_form": "0.06771901718752749 * dh/dx0{power: 1.0} * T{power: 2.0} + 0.02378378218179368 * h{power: 2.0} * dh/dx0{power: 1.0} + 1.2226304977417828 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))})}),)",
+        "wape": 0.6006281376568167,
+        "instability": 1.129020807904582,
+        "weights_final": [
+          0.06771901718752749,
+          0.02378378218179368,
+          1.2226304977417828,
+          0.0
+        ]
+      },
+      {
+        "text_form": "1.2402016102977078 * T{power: 3.0} * h{power: 1.0} + 0.043249610345998 * h{power: 3.0} = dT/dx0{power: 1.0} * T{power: 3.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 3.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 3.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 3.0)}))})}),)",
+        "wape": 0.6041280140995255,
+        "instability": 0.6136275638359047,
+        "weights_final": [
+          1.2402016102977078,
+          0.043249610345998,
+          0.0
+        ]
+      },
+      {
+        "text_form": "0.08873401058490622 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + 0.8972620437729146 * h{power: 2.0} = h{power: 1.0} * dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 2.0)}))})}),)",
+        "wape": 0.62227791283086,
+        "instability": 0.36414429951346905,
+        "weights_final": [
+          0.08873401058490622,
+          0.8972620437729146,
+          0.0
+        ]
+      },
+      {
+        "text_form": "0.19331094664152876 * dh/dx0{power: 1.0} + 1.023396410053402 * h{power: 1.0} = dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6788995363005176,
+        "instability": 0.3178652787087414,
+        "weights_final": [
+          0.19331094664152876,
+          1.023396410053402,
+          0.0
+        ]
+      },
+      {
+        "text_form": "-0.658273561526177 * T{power: 3.0} * dT/dx0{power: 1.0} + 0.8279569355195852 * h{power: 1.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0} * dh/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 3.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6834869863233134,
+        "instability": 0.30027244162039946,
+        "weights_final": [
+          -0.658273561526177,
+          0.8279569355195852,
+          0.0
+        ]
+      },
+      {
+        "text_form": "0.23072467251572523 * dh/dx0{power: 1.0} + 1.2063783032497264 * h{power: 1.0} * T{power: 2.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))})}),)",
+        "wape": 0.6893046243572974,
+        "instability": 0.21048400479773963,
+        "weights_final": [
+          0.23072467251572523,
+          1.2063783032497264,
+          0.0
+        ]
+      },
+      {
+        "text_form": "1.0210263766285381 * h{power: 1.0} = dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.7566963125394309,
+        "instability": 0.17133525376725878,
+        "weights_final": [
+          1.0210263766285381,
+          0.0
+        ]
+      },
+      {
+        "text_form": "0.19145109676130082 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.9437723302909375,
+        "instability": 0.15719216680565892,
+        "weights_final": [
+          0.19145109676130082,
+          0.0
+        ]
+      }
+    ],
+    "h": [
+      {
+        "text_form": "-3.847479848921891 * T{power: 3.0} + 0.5199715047562868 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * T{power: 2.0}",
+        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 3.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.49846758367289423,
+        "instability": 0.24328710540680448,
+        "weights_final": [
+          -3.847479848921891,
+          0.5199715047562868,
+          0.0
+        ]
+      },
+      {
+        "text_form": "-2.932597889957397 * T{power: 1.0} + 0.5770640694545963 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.6584995975598045,
+        "instability": 0.238629834647908,
+        "weights_final": [
+          -2.932597889957397,
+          0.5770640694545963,
+          0.0
+        ]
+      },
+      {
+        "text_form": "-2.906065354566826 * T{power: 1.0} = dh/dx0{power: 1.0}",
+        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
+        "wape": 0.768933229883897,
+        "instability": 0.0942446493065064,
+        "weights_final": [
+          -2.906065354566826,
+          0.0
+        ]
+      }
+    ]
+  }
+}
