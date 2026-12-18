@@ -14,8 +14,6 @@
   "pareto_fronts": {
     "T": [
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "1.4277084715816277 * h{power: 1.0} * T{power: 2.0} + 0.04421923211389028 * h{power: 2.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
         "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))})}),)",
         "wape": 0.6178093978754696,
@@ -25,27 +23,21 @@
           0.04421923211389028,
           0.0
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
-        "variant": "autonomous_poly",
-        "seed": 2024,
-        "text_form": "1.4277084715816277 * T{power: 2.0} * h{power: 1.0} + 0.04421923211389028 * h{power: 2.0} * dh/dx0{power: 1.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 2.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.6178093978754696,
-        "instability": 0.7628645591538064,
-        "weights_final": [
-          1.4277084715816277,
-          0.04421923211389028,
-          0.0
-        ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
         "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:100",
+          "autonomous_fd:2024",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:2024"
+        ],
+        "n_matched_runs": 7,
+        "is_compromise": false
+      },
+      {
         "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * T{power: 2.0} * h{power: 1.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.651758594152205,
@@ -55,42 +47,19 @@
           1.4100981946862288,
           0.0
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
-        "seed": 2024,
-        "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * h{power: 1.0} * T{power: 2.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
-        "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))})}),)",
-        "wape": 0.651758594152205,
-        "instability": 0.6348811009794857,
-        "weights_final": [
-          0.20738165328004132,
-          1.4100981946862288,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:2024",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:2024"
         ],
-        "is_explicit": false,
+        "n_matched_runs": 5,
         "is_compromise": false
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 42,
-        "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
-        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.651758594152205,
-        "instability": 0.6348811009794857,
-        "weights_final": [
-          0.20738165328004132,
-          1.4100981946862288,
-          0.0
-        ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
-        "variant": "autonomous_poly",
-        "seed": 2024,
         "text_form": "0.9064821961444498 * h{power: 1.0} * dh/dx0{power: 1.0} + -0.5227322606035125 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 3.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.6587922982766704,
@@ -100,27 +69,20 @@
           -0.5227322606035125,
           0.0
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
-        "seed": 999,
-        "text_form": "0.9064821961444497 * dh/dx0{power: 1.0} * h{power: 1.0} + -0.5227322606035126 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.6587922982766704,
-        "instability": 0.5947339883791476,
-        "weights_final": [
-          0.9064821961444497,
-          -0.5227322606035126,
-          0.0
+        "seed": 2024,
+        "matched_runs": [
+          "autonomous_fd:100",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024"
         ],
-        "is_explicit": false,
+        "n_matched_runs": 6,
         "is_compromise": false
       },
       {
-        "variant": "seasonal_poly",
-        "seed": 100,
         "text_form": "0.9681067745921368 * h{power: 1.0} + 0.1699693273786325 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dh/dx0{power: 1.0} + -0.9531593358721954 * T{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.6625232047714258,
@@ -131,12 +93,15 @@
           -0.9531593358721954,
           0.0
         ],
-        "is_explicit": true,
+        "variant": "seasonal_poly",
+        "seed": 100,
+        "matched_runs": [
+          "seasonal_poly:100"
+        ],
+        "n_matched_runs": 1,
         "is_compromise": false
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.6753155099565691,
@@ -146,27 +111,27 @@
           1.0860168634991185,
           0.0
         ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 2024,
-        "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.6753155099565691,
-        "instability": 0.4229925752410721,
-        "weights_final": [
-          0.17664902044231318,
-          1.0860168634991185,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
         "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:42",
+          "autonomous_fd:999",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024",
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:100",
+          "seasonal_poly:999",
+          "seasonal_poly:2024"
+        ],
+        "n_matched_runs": 13,
+        "is_compromise": false
+      },
+      {
         "text_form": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.7386430026221635,
@@ -175,26 +140,29 @@
           1.086552775561304,
           0.0
         ],
-        "is_explicit": true,
+        "variant": "autonomous_poly",
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:42",
+          "autonomous_fd:100",
+          "autonomous_fd:999",
+          "autonomous_fd:2024",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024",
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:100",
+          "seasonal_poly:999",
+          "seasonal_poly:2024"
+        ],
+        "n_matched_runs": 15,
         "is_compromise": true
       },
       {
-        "variant": "seasonal_poly",
-        "seed": 42,
-        "text_form": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.7386430026221635,
-        "instability": 0.1838402935687419,
-        "weights_final": [
-          1.086552775561304,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 100,
         "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.8821679959503813,
@@ -203,68 +171,19 @@
           -1.6424809061473833,
           0.0
         ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
         "variant": "seasonal_poly",
-        "seed": 2024,
-        "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.8821679959503813,
-        "instability": 0.17448559212675835,
-        "weights_final": [
-          -1.6424809061473833,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 42,
-        "text_form": "-1.6424809061473826 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.8821679959503813,
-        "instability": 0.17448559212675835,
-        "weights_final": [
-          -1.6424809061473826,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 7,
-        "text_form": "-1.6424809061473826 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.8821679959503813,
-        "instability": 0.17448559212675835,
-        "weights_final": [
-          -1.6424809061473826,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 999,
-        "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('power', 1.0), ('dim', 0.0), ('freq', 6.283)}))})}),)",
-        "wape": 0.8821679959503813,
-        "instability": 0.17448559212675835,
-        "weights_final": [
-          -1.6424809061473833,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "autonomous_fd",
         "seed": 100,
+        "matched_runs": [
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:100",
+          "seasonal_poly:999",
+          "seasonal_poly:2024"
+        ],
+        "n_matched_runs": 5,
+        "is_compromise": false
+      },
+      {
         "text_form": "0.16977392096372537 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.9454837337804711,
@@ -273,26 +192,19 @@
           0.16977392096372537,
           0.0
         ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_fd",
-        "seed": 42,
-        "text_form": "0.16977392096372537 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.9454837337804711,
-        "instability": 0.16400848458671433,
-        "weights_final": [
-          0.16977392096372537,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:42",
+          "autonomous_fd:100",
+          "autonomous_fd:999",
+          "autonomous_fd:2024"
         ],
-        "is_explicit": true,
+        "n_matched_runs": 5,
         "is_compromise": false
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "1.1188634878503319 * T{power: 2.0} = h{power: 1.0} * dT/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.9612363239874151,
@@ -301,42 +213,21 @@
           1.1188634878503319,
           0.0
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
-        "seed": 7,
-        "text_form": "1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))})}),)",
-        "wape": 0.9612363239874151,
-        "instability": 0.1438723993073019,
-        "weights_final": [
-          1.118863487850332,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024"
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
-        "variant": "autonomous_poly",
-        "seed": 999,
-        "text_form": "1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.9612363239874151,
-        "instability": 0.1438723993073019,
-        "weights_final": [
-          1.118863487850332,
-          0.0
-        ],
-        "is_explicit": false,
+        "n_matched_runs": 5,
         "is_compromise": false
       }
     ],
     "h": [
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.2095756347864883 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
         "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.5463051747441582,
@@ -346,42 +237,20 @@
           -3.2095756347864883,
           0.0
         ],
-        "is_explicit": false,
+        "variant": "autonomous_poly",
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024",
+          "seasonal_poly:2024"
+        ],
+        "n_matched_runs": 6,
         "is_compromise": true
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 2024,
-        "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = T{power: 1.0} * dh/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.5463051747441582,
-        "instability": 0.4401576998436941,
-        "weights_final": [
-          -0.07634034805730959,
-          -3.209575634786488,
-          0.0
-        ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
-        "variant": "autonomous_poly",
-        "seed": 999,
-        "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.5463051747441582,
-        "instability": 0.4401576998436941,
-        "weights_final": [
-          -0.07634034805730959,
-          -3.209575634786488,
-          0.0
-        ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 100,
         "text_form": "0.1269859417584806 * dh/dx0{power: 1.0} * h{power: 2.0} + -4.019695546334856 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 3.0} = T{power: 2.0} * dh/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))})}),)",
         "wape": 0.5952287328251,
@@ -391,12 +260,15 @@
           -4.019695546334856,
           0.0
         ],
-        "is_explicit": false,
+        "variant": "seasonal_poly",
+        "seed": 100,
+        "matched_runs": [
+          "seasonal_poly:100"
+        ],
+        "n_matched_runs": 1,
         "is_compromise": false
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.8250184757375676 * T{power: 1.0} = dh/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.6738440115012316,
@@ -406,42 +278,26 @@
           -2.8250184757375676,
           0.0
         ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
-        "variant": "seasonal_poly",
-        "seed": 42,
-        "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.825018475737568 * T{power: 1.0} = dh/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.6738440115012316,
-        "instability": 0.34351607282675234,
-        "weights_final": [
-          0.49354851461666266,
-          -2.825018475737568,
-          0.0
-        ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
-        "seed": 7,
-        "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.825018475737568 * T{power: 1.0} = dh/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.6738440115012316,
-        "instability": 0.34351607282675234,
-        "weights_final": [
-          0.49354851461666266,
-          -2.825018475737568,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:100",
+          "autonomous_fd:999",
+          "autonomous_fd:2024",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024",
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:999"
         ],
-        "is_explicit": true,
+        "n_matched_runs": 12,
         "is_compromise": false
       },
       {
-        "variant": "seasonal_poly",
-        "seed": 100,
         "text_form": "-3.0836920828353054 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} + 0.14690499070874047 * dT/dx0{power: 1.0} * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dh/dx0{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0}",
         "canonical": "(frozenset({frozenset({('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.7474936218676139,
@@ -451,27 +307,19 @@
           0.14690499070874047,
           0.0
         ],
-        "is_explicit": false,
-        "is_compromise": false
-      },
-      {
         "variant": "seasonal_poly",
-        "seed": 7,
-        "text_form": "-3.0836920828353063 * T{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} + 0.14690499070874047 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0}",
-        "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('cos', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)}))}), frozenset({('sin', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.7474936218676139,
-        "instability": 0.313533367200188,
-        "weights_final": [
-          -3.0836920828353063,
-          0.14690499070874047,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:100",
+          "seasonal_poly:999",
+          "seasonal_poly:2024"
         ],
-        "is_explicit": false,
+        "n_matched_runs": 5,
         "is_compromise": false
       },
       {
-        "variant": "autonomous_poly",
-        "seed": 100,
         "text_form": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
         "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
         "wape": 0.7532564788190411,
@@ -480,21 +328,26 @@
           -2.8238265363699275,
           0.0
         ],
-        "is_explicit": true,
-        "is_compromise": false
-      },
-      {
         "variant": "autonomous_poly",
-        "seed": 2024,
-        "text_form": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
-        "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
-        "wape": 0.7532564788190411,
-        "instability": 0.05954885023478116,
-        "weights_final": [
-          -2.8238265363699275,
-          0.0
+        "seed": 100,
+        "matched_runs": [
+          "autonomous_fd:7",
+          "autonomous_fd:42",
+          "autonomous_fd:100",
+          "autonomous_fd:999",
+          "autonomous_fd:2024",
+          "autonomous_poly:7",
+          "autonomous_poly:42",
+          "autonomous_poly:100",
+          "autonomous_poly:999",
+          "autonomous_poly:2024",
+          "seasonal_poly:7",
+          "seasonal_poly:42",
+          "seasonal_poly:100",
+          "seasonal_poly:999",
+          "seasonal_poly:2024"
         ],
-        "is_explicit": true,
+        "n_matched_runs": 15,
         "is_compromise": false
       }
     ]
@@ -1469,8 +1322,6 @@
       "non_dominated_front": {
         "T": [
           {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "1.4277084715816277 * h{power: 1.0} * T{power: 2.0} + 0.04421923211389028 * h{power: 2.0} * dh/dx0{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))})}),)",
             "wape": 0.6178093978754696,
@@ -1480,27 +1331,18 @@
               0.04421923211389028,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 2024,
-            "text_form": "1.4277084715816277 * T{power: 2.0} * h{power: 1.0} + 0.04421923211389028 * h{power: 2.0} * dh/dx0{power: 1.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 2.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.6178093978754696,
-            "instability": 0.7628645591538064,
-            "weights_final": [
-              1.4277084715816277,
-              0.04421923211389028,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
             "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:2024"
+            ],
+            "n_matched_runs": 4,
+            "is_compromise": false
+          },
+          {
             "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * T{power: 2.0} * h{power: 1.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.651758594152205,
@@ -1510,42 +1352,18 @@
               1.4100981946862288,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
-            "seed": 2024,
-            "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * h{power: 1.0} * T{power: 2.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
-            "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))})}),)",
-            "wape": 0.651758594152205,
-            "instability": 0.6348811009794857,
-            "weights_final": [
-              0.20738165328004132,
-              1.4100981946862288,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:2024"
             ],
-            "is_explicit": false,
+            "n_matched_runs": 4,
             "is_compromise": false
           },
           {
-            "variant": "autonomous_poly",
-            "seed": 42,
-            "text_form": "0.20738165328004132 * dh/dx0{power: 1.0} + 1.4100981946862288 * T{power: 2.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.651758594152205,
-            "instability": 0.6348811009794857,
-            "weights_final": [
-              0.20738165328004132,
-              1.4100981946862288,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 2024,
             "text_form": "0.9064821961444498 * h{power: 1.0} * dh/dx0{power: 1.0} + -0.5227322606035125 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 3.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6587922982766704,
@@ -1555,27 +1373,19 @@
               -0.5227322606035125,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
-            "seed": 999,
-            "text_form": "0.9064821961444497 * dh/dx0{power: 1.0} * h{power: 1.0} + -0.5227322606035126 * T{power: 3.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.6587922982766704,
-            "instability": 0.5947339883791476,
-            "weights_final": [
-              0.9064821961444497,
-              -0.5227322606035126,
-              0.0
+            "seed": 2024,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
             ],
-            "is_explicit": false,
+            "n_matched_runs": 5,
             "is_compromise": false
           },
           {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6753155099565691,
@@ -1585,12 +1395,19 @@
               1.0860168634991185,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_poly",
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": false
           },
           {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7386430026221635,
@@ -1599,12 +1416,19 @@
               1.086552775561304,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_poly",
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": true
           },
           {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "1.1188634878503319 * T{power: 2.0} = h{power: 1.0} * dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.9612363239874151,
@@ -1613,42 +1437,21 @@
               1.1188634878503319,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
-            "seed": 7,
-            "text_form": "1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))})}),)",
-            "wape": 0.9612363239874151,
-            "instability": 0.1438723993073019,
-            "weights_final": [
-              1.118863487850332,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 999,
-            "text_form": "1.118863487850332 * T{power: 2.0} = dT/dx0{power: 1.0} * h{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.9612363239874151,
-            "instability": 0.1438723993073019,
-            "weights_final": [
-              1.118863487850332,
-              0.0
-            ],
-            "is_explicit": false,
+            "n_matched_runs": 5,
             "is_compromise": false
           }
         ],
         "h": [
           {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.2095756347864883 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.5463051747441582,
@@ -1658,42 +1461,19 @@
               -3.2095756347864883,
               0.0
             ],
-            "is_explicit": false,
+            "variant": "autonomous_poly",
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": true
           },
           {
-            "variant": "autonomous_poly",
-            "seed": 2024,
-            "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = T{power: 1.0} * dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.5463051747441582,
-            "instability": 0.4401576998436941,
-            "weights_final": [
-              -0.07634034805730959,
-              -3.209575634786488,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 999,
-            "text_form": "-0.07634034805730959 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + -3.209575634786488 * T{power: 2.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.5463051747441582,
-            "instability": 0.4401576998436941,
-            "weights_final": [
-              -0.07634034805730959,
-              -3.209575634786488,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 100,
             "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.8250184757375676 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6738440115012316,
@@ -1703,27 +1483,19 @@
               -2.8250184757375676,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_poly",
-            "seed": 7,
-            "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.825018475737568 * T{power: 1.0} = dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.6738440115012316,
-            "instability": 0.34351607282675234,
-            "weights_final": [
-              0.49354851461666266,
-              -2.825018475737568,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
             "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
+            ],
+            "n_matched_runs": 5,
+            "is_compromise": false
+          },
+          {
             "text_form": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7532564788190411,
@@ -1732,21 +1504,16 @@
               -2.8238265363699275,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_poly",
-            "seed": 2024,
-            "text_form": "-2.8238265363699275 * T{power: 1.0} = dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.7532564788190411,
-            "instability": 0.05954885023478116,
-            "weights_final": [
-              -2.8238265363699275,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_poly:7",
+              "autonomous_poly:42",
+              "autonomous_poly:100",
+              "autonomous_poly:999",
+              "autonomous_poly:2024"
             ],
-            "is_explicit": true,
+            "n_matched_runs": 5,
             "is_compromise": false
           }
         ]
@@ -2135,38 +1902,26 @@
       "non_dominated_front": {
         "T": [
           {
-            "variant": "autonomous_fd",
-            "seed": 2024,
-            "text_form": "1.5786430246598424 * T{power: 2.0} * h{power: 1.0} + 0.03243780087750575 * dh/dx0{power: 1.0} * h{power: 2.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 2.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))})}),)",
+            "text_form": "0.03243780087750575 * h{power: 2.0} * dh/dx0{power: 1.0} + 1.5786430246598426 * h{power: 1.0} * T{power: 2.0} = dT/dx0{power: 1.0} * T{power: 2.0}",
+            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 2.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7547620371491567,
-            "instability": 0.8467687435733857,
+            "instability": 0.8467687435733859,
             "weights_final": [
-              1.5786430246598424,
               0.03243780087750575,
+              1.5786430246598426,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 7,
-            "text_form": "1.5786430246598433 * T{power: 2.0} * h{power: 1.0} + 0.03243780087750576 * h{power: 2.0} * dh/dx0{power: 1.0} = T{power: 2.0} * dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('h', frozenset({('power', 2.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.7547620371491567,
-            "instability": 0.8467687435733857,
-            "weights_final": [
-              1.5786430246598433,
-              0.03243780087750576,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_fd",
             "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:100",
+              "autonomous_fd:2024"
+            ],
+            "n_matched_runs": 3,
+            "is_compromise": false
+          },
+          {
             "text_form": "-0.08311692938682659 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} + 1.5394455440443713 * T{power: 3.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 3.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 3.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))})}),)",
             "wape": 0.7695651646716487,
@@ -2176,42 +1931,18 @@
               1.5394455440443713,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_fd",
-            "seed": 2024,
-            "text_form": "-0.08311692938682658 * dT/dx0{power: 1.0} * dh/dx0{power: 1.0} + 1.5394455440443717 * T{power: 3.0} * h{power: 1.0} = dT/dx0{power: 1.0} * T{power: 3.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 3.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))})}),)",
-            "wape": 0.7695651646716487,
-            "instability": 0.744522424307703,
-            "weights_final": [
-              -0.08311692938682658,
-              1.5394455440443717,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:42",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
             ],
-            "is_explicit": false,
+            "n_matched_runs": 4,
             "is_compromise": false
           },
           {
-            "variant": "autonomous_fd",
-            "seed": 999,
-            "text_form": "-0.08311692938682658 * dT/dx0{power: 1.0} * dh/dx0{power: 1.0} + 1.5394455440443717 * h{power: 1.0} * T{power: 3.0} = dT/dx0{power: 1.0} * T{power: 3.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('T', frozenset({('power', 3.0)}))})}),)",
-            "wape": 0.7695651646716487,
-            "instability": 0.744522424307703,
-            "weights_final": [
-              -0.08311692938682658,
-              1.5394455440443717,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 7,
             "text_form": "1.1643420666709823 * h{power: 1.0} + 0.16998490084627887 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7881814798030947,
@@ -2221,12 +1952,17 @@
               0.16998490084627887,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_fd",
+            "seed": 7,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:42",
+              "autonomous_fd:999"
+            ],
+            "n_matched_runs": 3,
             "is_compromise": false
           },
           {
-            "variant": "autonomous_fd",
-            "seed": 100,
             "text_form": "1.1639313672002367 * h{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.8312283462900599,
@@ -2235,26 +1971,19 @@
               1.1639313672002367,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_fd",
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:42",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": true
           },
           {
-            "variant": "autonomous_fd",
-            "seed": 7,
-            "text_form": "1.163931367200237 * h{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8312283462900599,
-            "instability": 0.20216988597515018,
-            "weights_final": [
-              1.163931367200237,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 100,
             "text_form": "0.16977392096372537 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.9454837337804711,
@@ -2263,28 +1992,21 @@
               0.16977392096372537,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_fd",
-            "seed": 42,
-            "text_form": "0.16977392096372537 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.9454837337804711,
-            "instability": 0.16400848458671433,
-            "weights_final": [
-              0.16977392096372537,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:42",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
             ],
-            "is_explicit": true,
+            "n_matched_runs": 5,
             "is_compromise": false
           }
         ],
         "h": [
           {
-            "variant": "autonomous_fd",
-            "seed": 100,
             "text_form": "-0.2258371004255084 * h{power: 3.0} * T{power: 1.0} + 0.22594972150405718 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} = h{power: 1.0} * dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)})), ('h', frozenset({('power', 3.0)}))}), frozenset({('h', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.771398067748337,
@@ -2294,57 +2016,18 @@
               0.22594972150405718,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 2024,
-            "text_form": "-0.2258371004255085 * T{power: 1.0} * h{power: 3.0} + 0.22594972150405718 * dT/dx0{power: 1.0} * dh/dx0{power: 1.0} = dh/dx0{power: 1.0} * h{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 3.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.771398067748337,
-            "instability": 0.4581192048666278,
-            "weights_final": [
-              -0.2258371004255085,
-              0.22594972150405718,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 7,
-            "text_form": "-0.2258371004255085 * h{power: 3.0} * T{power: 1.0} + 0.22594972150405718 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} = h{power: 1.0} * dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)})), ('h', frozenset({('power', 3.0)}))})}),)",
-            "wape": 0.771398067748337,
-            "instability": 0.4581192048666278,
-            "weights_final": [
-              -0.2258371004255085,
-              0.22594972150405718,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 999,
-            "text_form": "-0.2258371004255085 * h{power: 3.0} * T{power: 1.0} + 0.22594972150405718 * dh/dx0{power: 1.0} * dT/dx0{power: 1.0} = h{power: 1.0} * dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 3.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.771398067748337,
-            "instability": 0.4581192048666278,
-            "weights_final": [
-              -0.2258371004255085,
-              0.22594972150405718,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "autonomous_fd",
             "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
+            ],
+            "n_matched_runs": 4,
+            "is_compromise": false
+          },
+          {
             "text_form": "0.49941963119221167 * dT/dx0{power: 1.0} + -3.0633922777140326 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.8070215015332095,
@@ -2354,42 +2037,18 @@
               -3.0633922777140326,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_fd",
+            "seed": 100,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
+            ],
+            "n_matched_runs": 4,
             "is_compromise": true
           },
           {
-            "variant": "autonomous_fd",
-            "seed": 2024,
-            "text_form": "0.49941963119221167 * dT/dx0{power: 1.0} + -3.0633922777140326 * T{power: 1.0} = dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8070215015332095,
-            "instability": 0.26900518476019974,
-            "weights_final": [
-              0.49941963119221167,
-              -3.0633922777140326,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 7,
-            "text_form": "-3.063392277714032 * T{power: 1.0} + 0.49941963119221167 * dT/dx0{power: 1.0} = dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8070215015332095,
-            "instability": 0.26900518476019974,
-            "weights_final": [
-              -3.063392277714032,
-              0.49941963119221167,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "autonomous_fd",
-            "seed": 42,
             "text_form": "-3.063444459593911 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.8731602718628916,
@@ -2398,7 +2057,16 @@
               -3.063444459593911,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "autonomous_fd",
+            "seed": 42,
+            "matched_runs": [
+              "autonomous_fd:7",
+              "autonomous_fd:42",
+              "autonomous_fd:100",
+              "autonomous_fd:999",
+              "autonomous_fd:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": false
           }
         ]
@@ -2822,8 +2490,6 @@
       "non_dominated_front": {
         "T": [
           {
-            "variant": "seasonal_poly",
-            "seed": 42,
             "text_form": "0.2317724142779613 * dh/dx0{power: 1.0} * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} + 1.1381928596690132 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * h{power: 1.0} + -0.1134696076682379 * T{power: 3.0} = sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)})), ('h', frozenset({('power', 1.0)}))}), frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 3.0)}))}), frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6432457332046063,
@@ -2834,12 +2500,15 @@
               -0.1134696076682379,
               0.0
             ],
-            "is_explicit": false,
+            "variant": "seasonal_poly",
+            "seed": 42,
+            "matched_runs": [
+              "seasonal_poly:42"
+            ],
+            "n_matched_runs": 1,
             "is_compromise": false
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 100,
             "text_form": "0.9681067745921368 * h{power: 1.0} + 0.1699693273786325 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dh/dx0{power: 1.0} + -0.9531593358721954 * T{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6625232047714258,
@@ -2850,42 +2519,37 @@
               -0.9531593358721954,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "seasonal_poly",
+            "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:100"
+            ],
+            "n_matched_runs": 1,
             "is_compromise": false
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 2024,
-            "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
+            "text_form": "1.0860168634991187 * h{power: 1.0} + 0.17664902044231318 * dh/dx0{power: 1.0} = dT/dx0{power: 1.0}",
+            "canonical": "(frozenset({frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6753155099565691,
-            "instability": 0.4229925752410721,
+            "instability": 0.42299257524107226,
             "weights_final": [
+              1.0860168634991187,
               0.17664902044231318,
-              1.0860168634991185,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "seasonal_poly",
-            "seed": 7,
-            "text_form": "0.17664902044231318 * dh/dx0{power: 1.0} + 1.0860168634991185 * h{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.6753155099565691,
-            "instability": 0.4229925752410721,
-            "weights_final": [
-              0.17664902044231318,
-              1.0860168634991185,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999",
+              "seasonal_poly:2024"
             ],
-            "is_explicit": true,
+            "n_matched_runs": 5,
             "is_compromise": false
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 42,
             "text_form": "1.086552775561304 * h{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('h', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7386430026221635,
@@ -2894,12 +2558,19 @@
               1.086552775561304,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "seasonal_poly",
+            "seed": 42,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999",
+              "seasonal_poly:2024"
+            ],
+            "n_matched_runs": 5,
             "is_compromise": true
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 100,
             "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.8821679959503813,
@@ -2908,68 +2579,19 @@
               -1.6424809061473833,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 2024,
-            "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8821679959503813,
-            "instability": 0.17448559212675835,
-            "weights_final": [
-              -1.6424809061473833,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 42,
-            "text_form": "-1.6424809061473826 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8821679959503813,
-            "instability": 0.17448559212675835,
-            "weights_final": [
-              -1.6424809061473826,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 7,
-            "text_form": "-1.6424809061473826 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.8821679959503813,
-            "instability": 0.17448559212675835,
-            "weights_final": [
-              -1.6424809061473826,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 999,
-            "text_form": "-1.6424809061473833 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} = dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)})), ('sin', frozenset({('power', 1.0), ('dim', 0.0), ('freq', 6.283)}))})}),)",
-            "wape": 0.8821679959503813,
-            "instability": 0.17448559212675835,
-            "weights_final": [
-              -1.6424809061473833,
-              0.0
-            ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "seasonal_poly",
             "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999",
+              "seasonal_poly:2024"
+            ],
+            "n_matched_runs": 5,
+            "is_compromise": false
+          },
+          {
             "text_form": "-1.1635613152106212 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dT/dx0{power: 1.0} * T{power: 1.0}",
             "canonical": "(frozenset({frozenset({('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.9965966147642239,
@@ -2978,56 +2600,20 @@
               -1.1635613152106212,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "seasonal_poly",
-            "seed": 42,
-            "text_form": "-1.1635613152106208 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dT/dx0{power: 1.0} * T{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('sin', frozenset({('dim', 0.0), ('freq', 6.283), ('power', 1.0)}))})}),)",
-            "wape": 0.9965966147642239,
-            "instability": 0.16920342892148185,
-            "weights_final": [
-              -1.1635613152106208,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999"
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 7,
-            "text_form": "-1.1635613152106208 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = T{power: 1.0} * dT/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('sin', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)}))})}),)",
-            "wape": 0.9965966147642239,
-            "instability": 0.16920342892148185,
-            "weights_final": [
-              -1.1635613152106208,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 999,
-            "text_form": "-1.1635613152106208 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dT/dx0{power: 1.0} * T{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('sin', frozenset({('power', 1.0), ('dim', 0.0), ('freq', 6.283)}))}), frozenset({('dT/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.9965966147642239,
-            "instability": 0.16920342892148185,
-            "weights_final": [
-              -1.1635613152106208,
-              0.0
-            ],
-            "is_explicit": false,
+            "n_matched_runs": 4,
             "is_compromise": false
           }
         ],
         "h": [
           {
-            "variant": "seasonal_poly",
-            "seed": 2024,
             "text_form": "-3.2095756347864888 * T{power: 2.0} + -0.07634034805730958 * dT/dx0{power: 1.0} * dh/dx0{power: 1.0} = dh/dx0{power: 1.0} * T{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 2.0)}))})}),)",
             "wape": 0.5463051747441582,
@@ -3037,12 +2623,15 @@
               -0.07634034805730958,
               0.0
             ],
-            "is_explicit": false,
+            "variant": "seasonal_poly",
+            "seed": 2024,
+            "matched_runs": [
+              "seasonal_poly:2024"
+            ],
+            "n_matched_runs": 1,
             "is_compromise": true
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 100,
             "text_form": "0.1269859417584806 * dh/dx0{power: 1.0} * h{power: 2.0} + -4.019695546334856 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 3.0} = T{power: 2.0} * dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 3.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('T', frozenset({('power', 2.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)})), ('h', frozenset({('power', 2.0)}))})}),)",
             "wape": 0.5952287328251,
@@ -3052,12 +2641,15 @@
               -4.019695546334856,
               0.0
             ],
-            "is_explicit": false,
+            "variant": "seasonal_poly",
+            "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:100"
+            ],
+            "n_matched_runs": 1,
             "is_compromise": false
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 42,
             "text_form": "0.49354851461666266 * dT/dx0{power: 1.0} + -2.825018475737568 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.6738440115012316,
@@ -3067,12 +2659,17 @@
               -2.825018475737568,
               0.0
             ],
-            "is_explicit": true,
+            "variant": "seasonal_poly",
+            "seed": 42,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:999"
+            ],
+            "n_matched_runs": 3,
             "is_compromise": false
           },
           {
-            "variant": "seasonal_poly",
-            "seed": 100,
             "text_form": "-3.0836920828353054 * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} * T{power: 1.0} + 0.14690499070874047 * dT/dx0{power: 1.0} * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} = dh/dx0{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0}",
             "canonical": "(frozenset({frozenset({('sin', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('T', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('power', 1.0), ('dim', 0.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7474936218676139,
@@ -3082,27 +2679,19 @@
               0.14690499070874047,
               0.0
             ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
-            "variant": "seasonal_poly",
-            "seed": 7,
-            "text_form": "-3.0836920828353063 * T{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0} + 0.14690499070874047 * sin{power: 1.0, freq: 6.283185307179586, dim: 0.0} * dT/dx0{power: 1.0} = dh/dx0{power: 1.0} * cos{power: 1.0, freq: 6.283185307179586, dim: 0.0}",
-            "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)})), ('cos', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)}))}), frozenset({('sin', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)})), ('dT/dx0', frozenset({('power', 1.0)}))}), frozenset({('cos', frozenset({('freq', 6.283), ('dim', 0.0), ('power', 1.0)})), ('dh/dx0', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.7474936218676139,
-            "instability": 0.313533367200188,
-            "weights_final": [
-              -3.0836920828353063,
-              0.14690499070874047,
-              0.0
-            ],
-            "is_explicit": false,
-            "is_compromise": false
-          },
-          {
             "variant": "seasonal_poly",
             "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999",
+              "seasonal_poly:2024"
+            ],
+            "n_matched_runs": 5,
+            "is_compromise": false
+          },
+          {
             "text_form": "-2.823826536369927 * T{power: 1.0} = dh/dx0{power: 1.0}",
             "canonical": "(frozenset({frozenset({('T', frozenset({('power', 1.0)}))}), frozenset({('dh/dx0', frozenset({('power', 1.0)}))})}),)",
             "wape": 0.7532564788190411,
@@ -3111,21 +2700,16 @@
               -2.823826536369927,
               0.0
             ],
-            "is_explicit": true,
-            "is_compromise": false
-          },
-          {
             "variant": "seasonal_poly",
-            "seed": 2024,
-            "text_form": "-2.823826536369928 * T{power: 1.0} = dh/dx0{power: 1.0}",
-            "canonical": "(frozenset({frozenset({('dh/dx0', frozenset({('power', 1.0)}))}), frozenset({('T', frozenset({('power', 1.0)}))})}),)",
-            "wape": 0.7532564788190411,
-            "instability": 0.05954885023478116,
-            "weights_final": [
-              -2.823826536369928,
-              0.0
+            "seed": 100,
+            "matched_runs": [
+              "seasonal_poly:7",
+              "seasonal_poly:42",
+              "seasonal_poly:100",
+              "seasonal_poly:999",
+              "seasonal_poly:2024"
             ],
-            "is_explicit": true,
+            "n_matched_runs": 5,
             "is_compromise": false
           }
         ]
